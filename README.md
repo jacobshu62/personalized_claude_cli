@@ -5,7 +5,7 @@ Claude interviews you. Saves a profile to `~/.claude/CLAUDE.md`. Every future Cl
 ## Install
 
 ```bash
-curl -o ~/.claude/commands/profile.md https://raw.githubusercontent.com/jacobalansmith/profile/main/profile.md
+curl -o ~/.claude/commands/profile.md https://raw.githubusercontent.com/jacobshu62/personalized_claude_cli/main/profile.md
 ```
 
 ## Run
